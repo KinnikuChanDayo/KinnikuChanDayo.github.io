@@ -92,8 +92,8 @@ export const site = {
 
   socials: [
     { id: "twitch", name: "Twitch", url: "https://www.twitch.tv/KinnikuChanDayo", label: "ライブ配信はこちら" },
-    { id: "youtube", name: "YouTube", url: "", label: "切り抜き・ショート" },
-    { id: "x", name: "X", url: "", label: "配信のお知らせ" },
+    { id: "youtube", name: "YouTube", url: "https://www.youtube.com/@KinnikuChanDayo", label: "実況動画・ショート" },
+    { id: "x", name: "X", url: "https://x.com/kinnikuchandayo", label: "配信のお知らせ" },
     { id: "tiktok", name: "TikTok", url: "", label: "ショート動画" },
     { id: "fuwatch", name: "ふわっち", url: "", label: "ライブ配信" },
   ] as SocialLink[],
